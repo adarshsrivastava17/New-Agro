@@ -19,10 +19,28 @@ const Contact = () => {
         });
     };
 
+    const WHATSAPP_NUMBER = '919816997333';
+
     const handleSubmit = (e) => {
         e.preventDefault();
-        // In production, this would send to a backend
-        console.log('Form submitted:', formData);
+
+        // Build WhatsApp message
+        let waMessage = `🌱 *New Enquiry - NEW AGRO*\n\n`;
+        waMessage += `👤 *Name:* ${formData.name}\n`;
+        waMessage += `📞 *Phone:* ${formData.phone}\n`;
+        if (formData.village) {
+            waMessage += `📍 *Village/Area:* ${formData.village}\n`;
+        }
+        waMessage += `🛒 *Requirement:* ${formData.requirement}\n`;
+        if (formData.message) {
+            waMessage += `💬 *Message:* ${formData.message}\n`;
+        }
+
+        const encodedMessage = encodeURIComponent(waMessage);
+        const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+        window.open(whatsappURL, '_blank');
+
         setIsSubmitted(true);
         setTimeout(() => setIsSubmitted(false), 5000);
         setFormData({
@@ -118,8 +136,8 @@ const Contact = () => {
                             <div className="contact__success">
                                 <span>✅</span>
                                 <div>
-                                    <strong>Thank you for reaching out!</strong>
-                                    <p>We&apos;ll get back to you within 24 hours.</p>
+                                    <strong>Redirecting to WhatsApp!</strong>
+                                    <p>Your query has been sent via WhatsApp. We&apos;ll respond shortly.</p>
                                 </div>
                             </div>
                         )}

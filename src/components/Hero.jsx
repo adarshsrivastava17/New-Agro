@@ -58,21 +58,21 @@ const Hero = () => {
                 <div className="hero__visual animate-fade-left delay-2">
                     <div className="hero__image-wrapper">
                         <div className="hero__image-card hero__image-card--1">
-                            <div className="hero__image-icon">💧</div>
-                            <span>Drip Irrigation</span>
+                            <div className="hero__image-icon">✅</div>
+                            <span>55% Subsidy</span>
                         </div>
                         <div className="hero__image-card hero__image-card--2">
-                            <div className="hero__image-icon">🌾</div>
-                            <span>Smart Farming</span>
+                            <div className="hero__image-icon">💧</div>
+                            <span>Drip & Sprinkler</span>
                         </div>
                         <div className="hero__image-card hero__image-card--3">
-                            <div className="hero__image-icon">📋</div>
-                            <span>Govt. Subsidy</span>
+                            <div className="hero__image-icon">🏛️</div>
+                            <span>Govt. Approved</span>
                         </div>
                         <div className="hero__main-visual">
                             <img
-                                src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=600&fit=crop&q=80"
-                                alt="Modern irrigation system on a farm field with sprinklers in action"
+                                src="/images/WhatsApp Image 2026-02-18 at 10.24.58 AM.jpeg"
+                                alt="Pradhan Mantri Krishi Sinchai Yojana - Government Irrigation Scheme"
                                 className="hero__image"
                             />
                         </div>
